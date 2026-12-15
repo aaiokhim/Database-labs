@@ -1,2 +1,5 @@
 .venv/
 .DS_Store
+.idea/
+lab5/test.sql
+README.md
